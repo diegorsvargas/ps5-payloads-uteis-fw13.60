@@ -10,6 +10,7 @@ import zipfile
 import tempfile
 import shutil
 from datetime import datetime
+from date_utils import BRASILIA_TIMEZONE, brasilia_date
 
 JSON_FILE = "payloads.json"
 PAYLOADS_DIR = "payloads"
@@ -213,7 +214,7 @@ def cleanup_and_record_stats():
                 print(f"  Recording stats for stale asset: {asset_name} (Downloads: {download_count})...")
                 stats[asset_name] = {
                     "download_count": download_count,
-                    "deleted_at": datetime.now().strftime("%Y-%m-%d")
+                    "deleted_at": datetime.now(BRASILIA_TIMEZONE).strftime("%Y-%m-%d")
                 }
                 stats_updated = True
                 
@@ -357,7 +358,7 @@ def update_payloads(target_name=None):
             gh_url = selected_asset["browser_download_url"]
             original_filename = selected_asset["name"]
             new_version = release["tag_name"]
-            new_date = release["published_at"][:10]
+            new_date = brasilia_date(release["published_at"])
             is_zip = original_filename.endswith(".zip")
             
             proposed_name = repo_name

@@ -12,6 +12,7 @@ import shutil
 from datetime import datetime
 from update_payloads import update_readme
 from icon_utils import convert_image_to_data_uri
+from date_utils import brasilia_date
 
 JSON_FILE = "payloads.json"
 PAYLOADS_DIR = "payloads"
@@ -242,7 +243,7 @@ def add_payload():
             "source": source_url,
             "source_direct": gh_url,
             "description": description,
-            "last_update": release["published_at"][:10],
+            "last_update": brasilia_date(release["published_at"]),
             "version": new_version,
             "category": category,
             "checksum": calculate_checksum(filepath)
