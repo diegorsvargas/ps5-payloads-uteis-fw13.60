@@ -92,6 +92,12 @@ def reorder_item(item):
             new_item[key] = item[key]
     return new_item
 
+def normalize_table_text(value):
+    text = str(value or "")
+    text = text.replace("\r\n", " ").replace("\r", " ").replace("\n", " ")
+    text = re.sub(r"[ \t]+", " ", text).strip()
+    return text.replace("|", "\\|")
+
 def update_readme():
     try:
         payloads = load_catalog()
@@ -105,12 +111,12 @@ def update_readme():
     ]
     
     for item in payloads:
-        name = item.get("name", "Unknown")
-        version = item.get("version", "Unknown")
-        description = item.get("description", "")
-        last_update = item.get("last_update", "Unknown")
-        source = item.get("source", "#")
-        url = item.get("url", "#")
+        name = normalize_table_text(item.get("name", "Unknown"))
+        version = normalize_table_text(item.get("version", "Unknown"))
+        description = normalize_table_text(item.get("description", ""))
+        last_update = normalize_table_text(item.get("last_update", "Unknown"))
+        source = normalize_table_text(item.get("source", "#"))
+        url = normalize_table_text(item.get("url", "#"))
         
         if not description:
             description = "No description provided."
@@ -449,7 +455,7 @@ def update_payloads(target_name=None):
         if item.get("filename"):
             item["url"] = f"{BASE_URL}/{item['filename']}"
             
-    payloads.sort(key=lambda x: x.get("last_update", ""), reverse=True)
+    payloads.sort(key=lambda x: x.get("name", "").lower())
     payloads = [reorder_item(p) for p in payloads]
     
     save_catalog(payloads)
