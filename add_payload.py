@@ -253,7 +253,7 @@ def add_payload():
             assign_icon(new_item, icon_data_uri)
         
         payloads.append(new_item)
-        payloads.sort(key=lambda x: x.get("last_update", ""), reverse=True)
+        payloads.sort(key=lambda x: x.get("name", "").lower())
         payloads = [reorder_item(p) for p in payloads]
         
         save_catalog(payloads)
