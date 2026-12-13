@@ -87,7 +87,8 @@
     "last_update": "2026-12-12",
     "version": "v1.5.0",
     "category": "Utilities & Tools",
-    "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf"
+    "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
+    "icon_key": "34b652ab9b6077dd6f624029b2cc7d27101347ce14f8f7c1ef0bf220dd935af5"
   },
   {
     "name": "kstuff-ng",
@@ -151,7 +152,8 @@
     "last_update": "2026-10-06",
     "version": "v1.0.4-hotfix1",
     "category": "Utilities & Tools",
-    "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624"
+    "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
+    "icon_key": "f16ba83ab5108ecd781166ad24a6427d803debca4e37d99d97cf56ab1a3a4488"
   },
   {
     "name": "orbit-play-ps5",
@@ -228,7 +230,8 @@
     "last_update": "2026-08-15",
     "version": "2.1",
     "category": "Utilities & Tools",
-    "checksum": "e3392379d5bc6ca4e44cb0d2a1d8921083b2c3ea480725f68378831874542d8d"
+    "checksum": "e3392379d5bc6ca4e44cb0d2a1d8921083b2c3ea480725f68378831874542d8d",
+    "icon_key": "67af89b414981db74131d409be87d278a2c9d1d2e659d26f625ea041af1e076b"
   },
   {
     "name": "ps5-60FPS",
@@ -240,7 +243,8 @@
     "last_update": "2026-10-16",
     "version": "v1.0.0",
     "category": "Utilities & Tools",
-    "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b"
+    "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
+    "icon_key": "d2a1c7880a2ded0f3148f91c1b2de654a5183e8d9f2f716c8d646db793cc5560"
   },
   {
     "name": "PS5-Cleanup",
@@ -252,7 +256,8 @@
     "last_update": "2026-12-09",
     "version": "v1.7",
     "category": "Utilities & Tools",
-    "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e"
+    "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
+    "icon_key": "e8ca5598c698420850d1be4d1d8e6e9b0c2b0b23765e84b61b446f58b3177925"
   },
   {
     "name": "PS5-Game-Updater",
@@ -264,7 +269,8 @@
     "last_update": "2026-10-28",
     "version": "v1.1.2",
     "category": "Utilities & Tools",
-    "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c"
+    "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
+    "icon_key": "e2a2ecdb9b3accec0ee85c8a9e859034422826e3da55af9a7ecc886d91024424"
   },
   {
     "name": "ps5-homeassistant",
@@ -302,7 +308,8 @@
     "last_update": "2026-12-05",
     "version": "v0.9",
     "category": "Utilities & Tools",
-    "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
+    "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
+    "icon_key": "cf70c73a3f98be8ea55697fad8b4609d0fbcc43112600801e6773413265586ec"
   },
   {
     "name": "ps5-mvfg-fsr4",
@@ -314,7 +321,8 @@
     "last_update": "2026-12-13",
     "version": "fsr4-f7c-20261213",
     "category": "Utilities & Tools",
-    "checksum": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62"
+    "checksum": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62",
+    "icon_key": "6594466bbb63669fd946971b91e31e88a271d2e30eddf82d271a8c429f5f94d0"
   },
   {
     "name": "ps5-patchdl",
@@ -326,7 +334,8 @@
     "last_update": "2026-12-12",
     "version": "v0.3.16",
     "category": "Utilities & Tools",
-    "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40"
+    "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
+    "icon_key": "8f8fab4de39cce4d91b9ee383654d3c035a026b96699d7a788dcc84f01100297"
   },
   {
     "name": "ps5-smbd",
@@ -351,7 +360,8 @@
     "last_update": "2026-11-13",
     "version": "v1.4.0",
     "category": "Utilities & Tools",
-    "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f"
+    "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
+    "icon_key": "1cb66e98660279726aed15cdeb55783ef825547748153cc0837c5b9864a8ed96"
   },
   {
     "name": "ps5-web-browser-fullscreen",
@@ -442,7 +452,8 @@
     "last_update": "2026-10-11",
     "version": "v2.0",
     "category": "Utilities & Tools",
-    "checksum": "646ecb71e80415ab9d9c651539451d38ee0052a5997f7ef7504a42932c7f8261"
+    "checksum": "646ecb71e80415ab9d9c651539451d38ee0052a5997f7ef7504a42932c7f8261",
+    "icon_key": "4e0b32c665622400b2b1550a004a41324876a0d16f115cd7291644431d27d2d9"
   },
   {
     "name": "remoteplay_unlock",
@@ -520,7 +531,8 @@
     "last_update": "2026-10-04",
     "version": "v0.0.1",
     "category": "Utilities & Tools",
-    "checksum": "77cdae56b7d965f7e26d15ffc5841c064e0785067d98dc9e3be20e1ab5cb1b5e"
+    "checksum": "77cdae56b7d965f7e26d15ffc5841c064e0785067d98dc9e3be20e1ab5cb1b5e",
+    "icon_key": "aacf0fd401dbb36490d9d0124cc94414ac2fc50b9713aa8170ac0345bf5d1a69"
   },
   {
     "name": "zftpd",
