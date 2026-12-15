@@ -271,15 +271,15 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
-      "filename": "ps5-cleanup_v1.7.elf",
-      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5-cleanup_v1.7.elf",
+      "filename": "ps5-cleanup_v1.8.elf",
+      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5-cleanup_v1.8.elf",
       "source": "https://github.com/xxbneutzernamexx/ps5-cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
       "description": "Limpe um PS5 desbloqueado deixando-o como novo, sem precisar reinstalar o sistema.",
-      "last_update": "2026-12-09",
-      "version": "v1.7",
+      "last_update": "2026-12-13",
+      "version": "v1.8",
       "category": "Utilities & Tools",
-      "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
+      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
       "icon_key": "e8ca5598c698420850d1be4d1d8e6e9b0c2b0b23765e84b61b446f58b3177925"
     },
     {
@@ -454,15 +454,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.35.elf",
-      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5upload_v13.1.35.elf",
+      "filename": "ps5upload_v13.1.38.elf",
+      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5upload_v13.1.38.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
       "description": "Transferências e instalação de jogos/apps diretamente pelo PC (requer app) pela rede SMB, Pendrive e link (rede interna ou externa). Instala pastas de jogos e pacotes ou imagens de jogos (.exfat, .pkg. .ffpkg, .ffpfsc) e tbm  comprime. Permite enviar/sincronizar saves, cheats, controles, tem tem retomada automática após queda de conexão.",
-      "last_update": "2026-12-13",
-      "version": "v13.1.35",
+      "last_update": "2026-12-14",
+      "version": "v13.1.38",
       "category": "Networking & Servers",
-      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
+      "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {

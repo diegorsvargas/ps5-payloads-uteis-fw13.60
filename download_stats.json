@@ -1006,5 +1006,13 @@
   "ps5upload_v13.1.28.elf": {
     "download_count": 5658,
     "deleted_at": "2026-12-12"
+  },
+  "ps5-cleanup_v1.7.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-15"
+  },
+  "ps5upload_v13.1.35.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-15"
   }
 }
