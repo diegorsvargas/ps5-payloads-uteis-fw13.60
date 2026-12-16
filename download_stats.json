@@ -1014,5 +1014,9 @@
   "ps5upload_v13.1.35.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-15"
+  },
+  "ps5-patchdl_v0.3.16.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-16"
   }
 }

@@ -355,15 +355,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "ps5-patchdl_v0.3.16.elf",
-      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5-patchdl_v0.3.16.elf",
+      "filename": "ps5-patchdl_v0.3.17.elf",
+      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5-patchdl_v0.3.17.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
       "description": "Atualizações oficiais para seus jogos de PS5 e PS4 a partir de qualquer navegador. O PatchDL roda no PS5, encontra a atualização mais recente de cada jogo instalado, baixa com conexões paralelas e retomada e instala direto no console. Interface web para celular, notebook e TV, além de atalho na tela inicial. Funciona nos firmwares 1.00 a 13.60.",
-      "last_update": "2026-12-12",
-      "version": "v0.3.16",
+      "last_update": "2026-12-15",
+      "version": "v0.3.17",
       "category": "Utilities & Tools",
-      "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
+      "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "icon_key": "8f8fab4de39cce4d91b9ee383654d3c035a026b96699d7a788dcc84f01100297"
     },
     {
