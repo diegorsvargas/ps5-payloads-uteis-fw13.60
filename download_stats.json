@@ -1034,5 +1034,13 @@
   "ps5-web-file-manager_v1.16.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-16"
+  },
+  "garlic-savemgr_v2.0.4.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-17"
+  },
+  "ps5upload_v13.1.38.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-17"
   }
 }
