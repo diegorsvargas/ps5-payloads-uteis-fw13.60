@@ -341,15 +341,15 @@
     {
       "id": "ps5-mvfg-fsr4",
       "name": "ps5-mvfg-fsr4",
-      "filename": "ps5-mvfg-fsr4_fsr4-f8-20261217.elf",
-      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5-mvfg-fsr4_fsr4-f8-20261217.elf",
+      "filename": "ps5-mvfg-fsr4_v1.0.0.elf",
+      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5-mvfg-fsr4_v1.0.0.elf",
       "source": "https://github.com/windystrife/ps5-mvfg-fsr4/releases",
-      "source_direct": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f8-20261217/ps5-fg-f8.elf",
+      "source_direct": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
       "description": "Cópia privada de desenvolvimento do Swordpdf/ps5-mvfg (GPL-3.0) para pesquisa do upscaler FSR4-Lite.",
-      "last_update": "2026-12-16",
-      "version": "fsr4-f8-20261217",
+      "last_update": "2026-12-20",
+      "version": "v1.0.0",
       "category": "Utilities & Tools",
-      "checksum": "3c50786993299be1409e5507c9954109f98de59befc7f0ba9227be2c792af385",
+      "checksum": "2287ae1d8083eb4032a92723076e0c54ba4a6d40ac35bd7f8eab928c781e2e0d",
       "icon_key": "6594466bbb63669fd946971b91e31e88a271d2e30eddf82d271a8c429f5f94d0"
     },
     {
@@ -454,15 +454,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.48.elf",
-      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5upload_v13.1.48.elf",
+      "filename": "ps5upload_v13.1.49.elf",
+      "url": "https://github.com/diegorsvargas/ps5-payloads-uteis-fw13.60/releases/download/payloads-mirror/ps5upload_v13.1.49.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.48/ps5upload-13.1.48.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
       "description": "Transferências e instalação de jogos/apps diretamente pelo PC (requer app) pela rede SMB, Pendrive e link (rede interna ou externa). Instala pastas de jogos e pacotes ou imagens de jogos (.exfat, .pkg. .ffpkg, .ffpfsc) e tbm  comprime. Permite enviar/sincronizar saves, cheats, controles, tem tem retomada automática após queda de conexão.",
       "last_update": "2026-12-20",
-      "version": "v13.1.48",
+      "version": "v13.1.49",
       "category": "Networking & Servers",
-      "checksum": "9f245e8e4cbccb9ee4fa89b6567a95e4fd739779dba3d1e4da7db0795b50af9c",
+      "checksum": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {

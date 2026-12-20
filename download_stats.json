@@ -1066,5 +1066,13 @@
   "ps5upload_v13.1.45.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-20"
+  },
+  "ps5-mvfg-fsr4_fsr4-f8-20261217.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-20"
+  },
+  "ps5upload_v13.1.48.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-20"
   }
 }
