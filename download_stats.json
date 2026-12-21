@@ -1074,5 +1074,21 @@
   "ps5upload_v13.1.48.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-20"
+  },
+  "BFpilot_v0.5.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-21"
+  },
+  "hearbridge-ps5_v1.5.0.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-21"
+  },
+  "ps5-patchdl_v0.3.17.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-21"
+  },
+  "ps5upload_v13.1.49.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-21"
   }
 }
