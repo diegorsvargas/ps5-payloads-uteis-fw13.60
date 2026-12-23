@@ -1098,5 +1098,25 @@
   "ps5upload_v13.1.52.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-22"
+  },
+  "ps5-cleanup_v1.8.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-23"
+  },
+  "ps5-mvfg-fsr4_v1.0.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
+  },
+  "ps5upload_v13.1.55.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
+  },
+  "ShadowMountPlus_1.7beta12.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-23"
+  },
+  "WelcomeHubActivator_v1.2.0.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-23"
   }
 }
