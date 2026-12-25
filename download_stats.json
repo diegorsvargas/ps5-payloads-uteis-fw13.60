@@ -1134,5 +1134,37 @@
   "PSWloader_v1.3.31.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-24"
+  },
+  "ftpsrv-drakmor_1.16-ng-stable.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-25"
+  },
+  "garlic-savemgr_v2.0.8.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "hearbridge-ps5_v1.5.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "nanoDNS_0.4.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-25"
+  },
+  "ps5debug-NG_1.3.3.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-25"
+  },
+  "ps5upload_v14.0.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "PSWloader_v1.4.11.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "zftpd_v1.7.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-25"
   }
 }
