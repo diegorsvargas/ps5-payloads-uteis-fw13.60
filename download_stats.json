@@ -1166,5 +1166,29 @@
   "zftpd_v1.7.1.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-25"
+  },
+  "BFpilot_v0.5.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "ps5-patchdl_v0.3.18.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "ps5upload_v14.0.3.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "PSWloader_v1.4.15.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "WelcomeHubActivator_v1.3.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "zftpd_1.7.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
   }
 }
