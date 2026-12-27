@@ -1190,5 +1190,29 @@
   "zftpd_1.7.2.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-26"
+  },
+  "kstuff-ng_v1.05.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-27"
+  },
+  "NeoEnabler_v0.8.0.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-27"
+  },
+  "prosperomgr_v1.2.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-27"
+  },
+  "ps5debug-NG_1.3.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-27"
+  },
+  "ps5upload_v14.0.10.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-27"
+  },
+  "PSWloader_v1.4.21.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-27"
   }
 }
