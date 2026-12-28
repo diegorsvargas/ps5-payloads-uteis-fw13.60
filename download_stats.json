@@ -1214,5 +1214,21 @@
   "PSWloader_v1.4.21.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-27"
+  },
+  "garlic-savemgr_v2.0.8-sdk-src.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-28"
+  },
+  "ps5-linux-loader_v2.5.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-28"
+  },
+  "ps5-patchdl_v0.3.19.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-28"
+  },
+  "ps5upload_v14.0.12.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-28"
   }
 }
