@@ -1230,5 +1230,25 @@
   "ps5upload_v14.0.12.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-28"
+  },
+  "NeoEnabler_v0.8.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-29"
+  },
+  "PKG-Manager_v1.5.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-29"
+  },
+  "pldmgr_v0.6.6.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-29"
+  },
+  "ps5upload_v14.0.14.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-29"
+  },
+  "WebKit-Autoloader-Installer_v0.9.0.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-29"
   }
 }
