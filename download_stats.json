@@ -1250,5 +1250,25 @@
   "WebKit-Autoloader-Installer_v0.9.0.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-29"
+  },
+  "garlic-savemgr_v2.0.12.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-30"
+  },
+  "NeoEnabler_v0.9.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-30"
+  },
+  "ps5-web-file-manager_v1.18.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-30"
+  },
+  "ps5upload_v14.0.15.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-30"
+  },
+  "zftpd_v1.8.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-30"
   }
 }
